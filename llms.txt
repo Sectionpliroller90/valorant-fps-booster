@@ -1,0 +1,56 @@
+# FPS Booster for Valorant
+
+> FPS Booster for Valorant is a free, open-source Valorant FPS booster for Windows 10 and 11 that applies the best Valorant settings for FPS, tunes a few Windows options and helps fix FPS drops, stuttering and input lag.
+
+FPS Booster for Valorant does what a careful settings guide tells you to do, in one place and with a way back. It writes optimized settings to the game's own `GameUserSettings.ini` (low materials and details, effects off, NVIDIA Reflex On + Boost, a frame cap, fullscreen, raw input buffer), sets a few Windows options that matter for games, and measures the result with a 60-second benchmark. The repository name is `valorant-fps-booster`.
+
+It is for Valorant players on Windows who want higher FPS, steadier 1% lows and lower input lag, including on low-end PCs and laptops, without registry "tweak packs" or paid boosters.
+
+It only changes the game's settings file, the game's launch options and Windows settings (power plan, hardware GPU scheduling, Game Mode, per-app GPU preference, background recording). Windows options switch back when the game closes. It does not inject code, read or write game memory, hook graphics APIs, show an in-game overlay or modify game files or Vanguard. Settings are written before the game starts; while you play it does nothing to the game. Everything it does can be done by hand, but no third-party tool can promise anything on behalf of Riot Games or Vanguard, and this project does not.
+
+On the test PC (RTX 4060, Ryzen 5 7600, 240 Hz, Competitive profile) average FPS went from 312 to 388, 1% low from 171 to 236 and PC latency from 9.8 ms to 6.3 ms. Results differ by PC; the built-in benchmark measures your own.
+
+## Key facts
+
+- Price: free, no ads, no account, no paid tier, no telemetry
+- License: MIT (open source)
+- Platforms: Windows 10 (22H2) or Windows 11, 64-bit; Valorant installed through the Riot Client; about 60 MB of disk space
+- GPUs: NVIDIA, AMD and Intel; NVIDIA Reflex options are skipped on AMD and Intel; graphics driver settings are not changed
+- What it changes: `GameUserSettings.ini`, the game's launch options and Windows settings
+- What it never touches: the game process, game memory, game files, Vanguard; no injection, no overlay
+- Anti-cheat: does only what you could do by hand in the game menu and Windows Settings; no tool can guarantee anything on behalf of Riot Games
+- Undo: a restore point (full copy of `GameUserSettings.ini` plus previous Windows values) before every change
+- Version: 1.0.0
+- Install: signed installer, portable zip, winget and Scoop (after the packages are accepted)
+- Not affiliated with or endorsed by Riot Games. Valorant is a trademark of Riot Games, Inc.
+
+## Features
+
+- One-click Optimize with Competitive, Balanced and Custom profiles
+- 14 tweaks in three groups (in game, Windows, network), each with its old and new value and an on/off toggle
+- 60-second benchmark with PresentMon: average FPS, 1% low, PC latency and stutters, with a run history
+- Restore points before every change; original settings kept until you delete them
+- Windows options switch back automatically when Valorant closes
+- Re-apply after game updates: checks the config file after a patch and reports which options were reset
+- Finds the game and the config file per Riot account automatically
+
+## Common questions
+
+- Is this Valorant FPS booster free? — Yes. It is free and open source under the MIT license, with no ads, account, paid tier or telemetry.
+- Can I get banned for using an FPS booster in Valorant? — We don't expect it, but no tool can promise anything on behalf of Riot Games or Vanguard. The app only changes the settings file, launch options and Windows settings; nothing touches the game process.
+- How do I fix FPS drops and stuttering in Valorant? — Turn off expensive effects, cap the frame rate a little below your uncapped average, use fullscreen, enable hardware GPU scheduling and stop background apps from updating. The Competitive profile does all of this.
+- What are the best Valorant settings for FPS? — Material, texture and detail quality Low, MSAA 2x or off, bloom, distortion, vignette and shadows off, NVIDIA Reflex On + Boost, fullscreen with V-Sync off, raw input buffer on and a frame cap.
+- Does it help on a low-end PC or laptop? — Usually yes, because Valorant is CPU-bound and the app removes work from both the game and Windows. Laptops should be plugged in.
+- Does it reduce input lag in Valorant? — Yes, mostly through NVIDIA Reflex On + Boost, raw input buffer, fullscreen and a frame cap. On the test PC PC latency went from 9.8 ms to 6.3 ms.
+- How do I undo everything? — Press Restore on the Optimize tab, or pick Original settings on the Restore tab. Uninstalling also offers to restore your original settings.
+- Does it run while I play? — No. Settings are written before the game starts; while Valorant runs, the app only waits for it to close to switch Windows options back.
+
+## Links
+
+- [README](https://github.com/Sectionpliroller90/valorant-fps-booster#readme): full description, benchmark numbers, comparison with guides, Razer Cortex and Hone, anti-cheat section, FAQ
+- [Download](https://github.com/Sectionpliroller90/valorant-fps-booster/releases/latest): latest installer and portable zip with SHA-256 checksums
+- [README in Spanish](https://github.com/Sectionpliroller90/valorant-fps-booster/blob/main/README.es.md): the same README in Spanish
+- [README in Arabic](https://github.com/Sectionpliroller90/valorant-fps-booster/blob/main/README.ar.md): the same README in Arabic (right-to-left)
+- [README in Hindi](https://github.com/Sectionpliroller90/valorant-fps-booster/blob/main/README.hi.md): the same README in Hindi
+- [README in Simplified Chinese](https://github.com/Sectionpliroller90/valorant-fps-booster/blob/main/README.zh-CN.md): the same README in Simplified Chinese
+- [README in Thai](https://github.com/Sectionpliroller90/valorant-fps-booster/blob/main/README.th.md): the same README in Thai
