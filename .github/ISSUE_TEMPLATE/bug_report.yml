@@ -1,0 +1,53 @@
+name: Bug report
+description: Something isn't working in FPS Booster for Valorant
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/Sectionpliroller90/valorant-fps-booster/issues) first.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no account names.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Pick Competitive  2. Press Optimize  3. Frame cap stays at Off in the game"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Optimize, Benchmark, Tweaks, Profiles, Restore points, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / monitor refresh rate
+      placeholder: "RTX 4060 · Ryzen 5 7600 · 240 Hz"
+  - type: textarea
+    id: bench
+    attributes:
+      label: Benchmark before and after (if relevant)
+      placeholder: "Stock 312 avg / 171 1% low → Competitive 388 / 236"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / diagnostics
+      render: shell
