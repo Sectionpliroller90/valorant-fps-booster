@@ -1,0 +1,30 @@
+name: Feature or tweak request
+description: Suggest an idea or a new setting for FPS Booster for Valorant
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "My FPS drops when…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: For a new tweak, say exactly which setting changes and where (game config file, launch option or Windows setting).
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Measured effect
+      description: Before and after numbers (average, 1% low, PC latency) and your hardware, if you have them.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea does not touch the game process, game files or Vanguard
+          required: true
