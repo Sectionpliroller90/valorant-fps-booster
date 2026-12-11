@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Export and import a profile as a file
 - More languages
 
+## 1.1.6 — 11 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shader cache covers the current act build
+- Restore works after a driver rollback
+
 ## [1.1.5] — 2026-11-26
 
 First public release.
